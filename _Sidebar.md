@@ -11,3 +11,7 @@
 [Save The Scenario](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Save-The-Scenario)
 <br />
 [Load The Scenario](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Load-The-Scenario)
+<br />
+[Export The RFDevice List](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Export-The-RFDevice-List)
+<br />
+[Import The RFDevice List](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Import-The-RFDevice-List)
