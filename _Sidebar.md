@@ -1,1 +1,5 @@
 [Home](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki)
+[Install](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Install)
+[The First Start](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/The-First-Start)
+[Create a RFDevice](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Create-a-RFDevice)
+[Delete a RFDevice](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Delete-a-RFDevice)
