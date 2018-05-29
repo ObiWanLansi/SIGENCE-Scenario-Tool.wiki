@@ -1,4 +1,4 @@
-# Welcome to the TransmitterTool wiki!
+# Welcome to the SIGENCE Scenario Tool wiki!
 
 ## For what is this tool
 ... Enter Text Here ...
