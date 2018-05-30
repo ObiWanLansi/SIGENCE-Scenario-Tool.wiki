@@ -3,7 +3,7 @@
 ***
 
 [Install](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Install)<br />
-* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Requirements)<br />
+* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/RuntimeRequirements)<br />
 * [Binaries](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Binaries)<br />
 * [SourceCode](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/SourceCode)<br />
     * [Download](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Download)<br />
@@ -34,3 +34,8 @@
 
 [The Next Steps](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/The-Next-Steps)<br />
 * [Create An Screenshot](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Create-An-Screenshot)<br />
+
+***
+
+[Software Development](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Software-Development)<br />
+* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/DevelopmentRequirements)<br />
