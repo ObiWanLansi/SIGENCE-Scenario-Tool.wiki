@@ -8,8 +8,6 @@
 * [SourceCode](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/SourceCode)<br />
     * [Download](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Download)<br />
     * [Build](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Build)<br />
-        * [VisualStudio](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/VisualStudio)<br />
-        * [MSBuild](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/MSBuild)<br />
 * [Configuration](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Configuration)<br />
 
 ***
