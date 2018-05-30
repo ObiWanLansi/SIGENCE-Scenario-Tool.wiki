@@ -38,8 +38,8 @@
 ***
 
 **Software Development**
-* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_Requirements)
-* [Environment](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_Environment)
-* [UnitTesting](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_UnitTesting)
-* [Documentation](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_Documentation)
+* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development-Requirements)
+* [Environment](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development-Environment)
+* [UnitTesting](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development-UnitTesting)
+* [Documentation](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development-Documentation)
 
