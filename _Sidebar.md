@@ -3,7 +3,7 @@
 ***
 
 **Install**
-* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Install_Requirements)
+* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Install-Requirements)
 * [Binaries](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Binaries)
 * [SourceCode](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/SourceCode)
     * [Download](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Download)
