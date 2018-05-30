@@ -3,7 +3,7 @@
 ***
 
 **Install**
-* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/RuntimeRequirements)
+* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Install_Requirements)
 * [Binaries](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Binaries)
 * [SourceCode](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/SourceCode)
     * [Download](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Download)
@@ -38,8 +38,8 @@
 ***
 
 **Software Development**
-* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/DevelopmentRequirements)
-* [Environment](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Environment)
-* [UnitTesting](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/DevelopmentUnitTesting)
-* [Documentation](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/DevelopmentDocumentation)
+* [Requirements](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_Requirements)
+* [Environment](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_Environment)
+* [UnitTesting](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_UnitTesting)
+* [Documentation](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Development_Documentation)
 
