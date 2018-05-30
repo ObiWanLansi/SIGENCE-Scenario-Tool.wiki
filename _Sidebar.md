@@ -5,7 +5,9 @@
 * [Binaries](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Binaries)<br />
 * [SourceCode](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/SourceCode)<br />
     * [Download](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Download)<br />
-    * [Building](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Building)<br />
+    * [Build](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Build)<br />
+        * [VisualStudio](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/VisualStudio)<br />
+        * [MSBuild](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/MSBuild)<br />
 * [Configuration](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/Configuration)<br />
 
 [The First Start](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/The-First-Start)<br />
