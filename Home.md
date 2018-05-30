@@ -1,4 +1,4 @@
-# Welcome to the SIGENCE Scenario Tool wiki!
+# Welcome To The SIGENCE Scenario Tool Wiki!
 
 ## For what is this tool
 ... Enter Text Here ...
