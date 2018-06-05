@@ -1,1 +1,1 @@
-There are no binaries avaible. If you want to start or user the SIGENCE Scenario Tool, you must download the sourcecode and compile it, look @ [SourceCode](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/wiki/SourceCode).
+The latest binaries are in [SIGENCEScenarioTool.Executable](https://github.com/ObiWanLansi/SIGENCE-Scenario-Tool/tree/master/SIGENCEScenarioTool.Executable) , you can download the complete repository as ZIP File, extract it, and then start the SIGENCEScenarioTool.exe .
